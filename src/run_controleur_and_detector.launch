@@ -1,0 +1,7 @@
+<launch>
+    <!-- Lancement du nœud détecteur d'obstacles -->
+    <node pkg="tb3_projet_lb" type="detector" name="detector" output="screen" />
+
+    <!-- Lancement du nœud contrôleur principal -->
+    <node pkg="tb3_projet_lb" type="controleur" name="controleur" output="screen" />
+</launch>
